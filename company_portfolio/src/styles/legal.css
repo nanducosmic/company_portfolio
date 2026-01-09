@@ -1,0 +1,253 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+/* HEADER */
+.header {
+  background: #0f172a;
+  color: #fff;
+  padding: 48px 20px;
+  text-align: center;
+}
+
+/* LAYOUT */
+.layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  align-items: start; /* prevent grid stretching */
+  align-content: start; /* prevent stretching to full height */
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: #f3f4f6;
+  border-radius: 14px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  height: auto; /* shrink to content height */
+}
+
+.sidebar h3 {
+  font-size: 14px;
+  margin-bottom: 16px;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 10px 12px;
+  color: #374151;
+  font-size: 14px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  transition: all 0.2s ease;
+}
+
+.sidebar nav a:hover {
+  background: #e0e7ff;
+  color: #4f46e5;
+}
+
+.sidebar nav a.sub-item {
+  padding-left: 24px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.divider-small {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 12px 0;
+}
+
+/* MAIN CONTENT */
+.content {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px 32px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+  height: auto; /* shrink to content */
+}
+
+/* PAGE TITLE */
+.page-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.effective-date {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* SECTIONS */
+.section {
+  margin-bottom: 24px;
+}
+
+.section h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.section p,
+.section li {
+  font-size: 15px;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.section ul {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+/* DIVIDER */
+.divider {
+  margin: 48px 0;
+  height: 1px;
+  background: #e5e7eb;
+  border: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ----------------- TABLET RESPONSIVE ----------------- */
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 160px 1fr;
+    gap: 24px;
+  }
+
+  .sidebar {
+    padding: 16px;
+  }
+
+  .sidebar h3 {
+    font-size: 13px;
+  }
+
+  .sidebar nav a {
+    font-size: 13px;
+    padding: 8px 10px;
+  }
+
+  .sidebar nav a.sub-item {
+    padding-left: 20px;
+  }
+
+  .content {
+    padding: 24px 20px;
+  }
+
+  .page-title {
+    font-size: 24px;
+  }
+
+  .effective-date {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .section h2 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .section p,
+  .section li {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+}
+
+/* ----------------- SMALL MOBILE (iPhone 5 / 320px) ----------------- */
+@media (max-width: 360px) {
+  .layout {
+    grid-template-columns: 80px 1fr;
+    gap: 8px;
+  }
+
+  .sidebar {
+    padding: 4px 3px;
+  }
+
+  .sidebar h3 {
+    font-size: 10px;
+    margin-bottom: 2px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .sidebar nav a {
+    font-size: 10px;
+    padding: 2px 3px;
+    margin-bottom: 1px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .sidebar nav a.sub-item {
+    padding-left: 6px;
+  }
+
+  .content {
+    padding: 12px 8px;  /* shrink container */
+  }
+
+  .page-title {
+    font-size: 18px;
+  }
+
+  .effective-date {
+    font-size: 12px;
+    margin-bottom: 12px;
+  }
+
+  .section h2 {
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+
+  .section p,
+  .section li {
+    font-size: 12px;
+    margin-bottom: 2px;
+  }
+
+  .divider {
+    margin: 24px 0;
+  }
+}
